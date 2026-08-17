@@ -34,6 +34,6 @@ Este repositorio reúne proyectos y prácticas desarrollados durante mi formaci�
 - Análisis de los datasets Iris y Credit Card Fraud Detection.
 - Evaluación e interpretación de los grupos obtenidos.
 
-## 🛠️ Librerías principales
+## Librerías principales
 
 Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn 
